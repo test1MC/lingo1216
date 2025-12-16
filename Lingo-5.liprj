@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LingoProject TargetLanguage="ru" xml:lang="ru" SourceLanguage="en-us" FileFormatVersion="6" CreatedInVersion="10" flattenSnippets="false" SourceControlBound="false" ActiveLanguage="ru">
+    <ProjectFile Source="Target/Flare.flprj" Target="Target/Flare.flprj" />
+    <TMConnection Connection="117072.db" ReadOnly="false" Type="StandAlone" />
+</LingoProject>

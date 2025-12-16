@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultSkin
+  Version="2"
+  SkinType="Component"
+  Comment="HTML5 Toolbar skin"
+  ComponentType="TopicToolbar"
+  EnableResponsiveOutput="True">
+  <Stylesheet />
+  <TopicToolbar
+    EnableCustomLayout="true"
+    Buttons="SelectLanguage|PreviousTopic|CurrentTopicIndex|NextTopic" />
+  <Strings />
+</CatapultSkin>
